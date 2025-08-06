@@ -1,0 +1,44 @@
+<div class="conteNav">
+  <nav id="productosNav">
+    <ul id="subProdNav">
+        <li id="subProdNavLiProdGen" onclick="cargarpaginaListaProductos('productsAdmin.html', 'insertJS')">Productos General</li>
+        <li id="subProdNavLiProdCat" onclick="cargarpaginaCatAdmin('catalogoAdmin.html', 'insertJS')">Productos por Categoría</li>
+        <li id="subProdNavLiProdTra" onclick="cargarpaginaCatTramos('tramosAdmin.html', 'insertJS')">Productos por Tramo</li>
+    </ul>
+  </nav>
+</div>
+<div id="listadoProductos">
+  <div class="Productos">
+    <h1>Productos</h1>
+    <div class="carrucel">
+      <div class="Producto">
+        <label class="agotado">Agotado</label>
+        <img class="imagen" src="img/Bananos.png" alt="se deberia de ver bananos" />
+        <p>Bananos</p>
+        <p>¢ 500,00 CRC</p>
+      </div>
+
+      <!--etiqueta atributo y valor  -->
+      <div class="Producto">
+        <label class="agotado">Agotado</label>
+        <img src="img/melon.png" alt="se deberia de ver melon" class="imagen" />
+
+        <p>Melón</p>
+        <p>¢ 500,00 CRC</p>
+      </div>
+
+      <div class="Producto">
+        <img src="img/sandia.png" alt="se deberia de ver sandia" class="imagen" onclick="cargarpaginaItem2('item2Admin.html', 'insertJS');"/>
+
+        <p onclick="cargarpaginaItem2('item2.html', 'insertJS');">Sandia</p>
+        <p>¢ 500,00 CRC</p>
+      </div>
+
+      <div class="Producto">
+        <img src="img/tomates.png" alt="se deberia ver tomates" class="imagen" onclick="cargarpaginaItem('itemAdmin.html', 'insertJS')" />
+        <p onclick="cargarpaginaItem('item.html', 'insertJS')">Tomate</p>
+        <p>¢ 1800,00 CRC</p>
+      </div>
+    </div>
+  </div>
+</div>

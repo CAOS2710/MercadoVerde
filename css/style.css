@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #5a630d;
+    z-index: 0;
+    font-family: 'Montserrat';
+}
+
+.contenedorBody {
+    height: auto;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-image: linear-gradient(#fdfff7 75%, #95703d);
+    border-radius: 20px;
+    z-index: 1;
+    font-family: 'Montserrat';
+}
+
+.contenedorLogo {
+    width:100%;
+    position: fixed;
+    z-index: 2;
+}
+
+#logoHeader {
+    position: sticky;
+    left: 30%;
+    top: 50px;
+    width: 40%;
+    height: 40%;
+    border-radius: 20px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+#btnRegistro {
+    position: absolute;
+    right: 100px;
+    margin: 1%;
+    background-color: #d1d97a;
+    color: black;
+    font-size: medium;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+#btnLogin {
+    position: absolute;
+    right: 200px;
+    margin: 1%;
+    margin-right: 25px;
+    background-color: #d1d97a;
+    color: black;
+    font-size: medium;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.descripcionPag {
+    padding-top: 600px;
+    text-align: center;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+#linea1 {
+    font-size: 30px;
+}
+
+#linea2 {
+    font-size: 25px;
+    font-style: italic;
+}
+
+h3 {
+    font-size: 25px;
+    text-align: center;
+}
+
+.redesSoc {
+    position: sticky;
+    display: flex;
+    text-align: center;
+    width: 80px;
+    height: 80px;
+    left: 44%;
+    cursor: pointer;
+    /*border-radius: 20px;*/
+    /*margin: 25px;*/
+    z-index: 2;
+}
+
+#btnRegistro2 {
+    position: sticky;
+    left: 46%;
+    margin: 1%;
+    background-color: #d1d97a    ;
+    color: black;
+    font-size: x-large;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.creadoPor {
+    margin: 100px;
+    font-weight: bold;
+    color: white;
+    font-size: 10px;
+    text-align: center;
+    padding: 20px;
+}
+
+#cnp {
+    font-size: 20px;
+    text-align: center;
+}
+
+#cnpLink {
+    font-size: 15px;
+    cursor: pointer;
+    color: blue;
+    text-align: center;
+}
+
+#ask {
+    margin-top: 50px;
+}
+
+#logoask {
+    height: 100px;
+    width: 100px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+/*LogIn*/
+
+.loginInfo {
+    padding-top: 600px;
+    text-align: center;
+    z-index: 2;
+}
+
+section form label {
+    margin: 5%;
+    font-size: 25px;
+}
+
+#casillaUser, #casillaPass {
+    width: 400px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+article {
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+h5 {
+    font-size: 15px;
+    text-align: center;
+}
+
+#submit {
+    background-color: #d1d97a    ;
+    color: black;
+    font-size: x-large;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.passReset {
+    font-size: 14px;
+    color: blue;
+    text-align: center;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    cursor: pointer;
+}
+
+.instrucccionesPassReset {
+    font-size: 14px;
+    color: black;
+    text-align: center;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    cursor: pointer;
+}
+
+/*Registro*/
+
+.registroInfo {
+    padding-top: 600px;
+    text-align: center;
+    z-index: 2;
+}
+
+section form label {
+    margin: 5%;
+    font-size: 25px;
+}
+
+#casillaNom, #casillaApe, #casillaMail, #casillaCed, #casillaTel, #casillaDir, #casillaPass, #casillaPassConfirm, select {
+    width: 400px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+#btnLogin2 {
+    position: absolute;
+    left: 47%;
+    margin: 1%;
+    background-color: #d1d97a    ;
+    color: black;
+    font-size: x-large;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+#passRequerimientos {
+    font-size: 12px;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+#passCoincide {
+    font-size: 12px;
+}

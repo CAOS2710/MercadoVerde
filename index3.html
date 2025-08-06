@@ -1,0 +1,100 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/styleindex2.css">
+    <script src="js/index2.js"></script>
+    <script src="https://kit.fontawesome.com/31e6f1c86d.js" crossorigin="anonymous"></script>
+    <title>Mercado Verde Cliente</title>
+</head>
+<body>
+    <div class="slider">
+        <div class="slide">
+            <img src="img/frutasyverduras2.png" alt="ad1">
+        </div>
+        <div class="slide">
+            <img src="img/frutasyverduras3.png" alt="ad2">
+        </div>
+        <div class="slide">
+            <img src="img/larger_agro3.png" alt="ad3">
+        </div>
+        <div class="slide">
+            <img src="img/larger_agro2.jpg" alt="ad4">
+        </div>
+        <div class="slide">
+            <img src="img/fruits.png" alt="ad4">
+        </div>
+    </div>
+    <nav style="height:133px; width:100%;">
+        <div style="width:100%; height:100px;">
+            <img   style="float:left; width:100px;height:100px;" id="logoindex" src="img/mercadoverde.jpeg" alt="Logo">
+            <i class="fa-solid fa-right-from-bracket"; id="btnPerfil"; type="button"; style="float:right; position:initial;margin-left:0px; cursor:pointer; font-size:larger"></i>
+            <i class="fa-solid fa-cart-shopping"; id="btnCarrito"; type="button"; style="float:right; position:initial;margin-left:0px; cursor:pointer; font-size:larger" onclick="carrito()"></i>
+                <div id="cart" class="cart">
+                    <span class="close" id="closeCart">&times;</span>
+                    <h2>Carrito de Compras</h2>
+                    <div id="cartContent">
+                    <p>Tomates</p>
+                    <p>Sandía</p>
+                    <hr>
+                    <p>Total     2300.00</p>
+                    <hr><br>
+                    <button onclick="carritoClose(); cargarpaginaCarritoComp('carrito.html', 'insertJS')">Ir a Pagar</button>
+                    <button>Limpiar Carrito</button>
+                    </div>
+                </div>
+            <i class="fa-solid fa-user"; id="btnPerfil"; type="button"; style="float:right; position:initial;margin-left:0px; cursor:pointer; font-size:larger"  onclick="cargarpaginaPerfil('perfilUsuario.html', 'insertJS')"></i>
+            <i class="fa-solid fa-bell"; id="btnNotif"; type="button"; style="float:right; position:initial;margin-left:0px; cursor:pointer; font-size:larger" onclick="notificacion()"></i>
+                <div id="notif" class="notif">
+                    <span class="close" id="closeNotif">&times;</span>
+                    <h2>Notificaciones</h2>
+                    <div id="notifContent">
+                    <p>Todas las notificaciones aparecerán aquí </p>
+                    <hr>
+                    <button>Borrar Notificaciones</button>
+                    </div>
+                </div>
+            <input style="float:right; position:initial;margin-left:0px;" type="button" id="btnBuscar" value="Buscar">
+            <input style="float:right; position:initial;margin-left:0px;" type="text" id="buscador" placeholder="Buscar en Catálogo">
+        </div>
+        <div class="contTab" style="position: initial;">
+            <ul style="position: initial;">
+                <li style="margin-top: -15px; padding-top: 5px;     height: 25px;"; onclick="cargarpaginaHome('homeCliente.html', 'insertJS')">Home</li>
+                <li style="margin-top: -15px; padding-top: 5px;     height: 25px;" onclick="cargarpaginaCat('producto.html', 'insertJS')">Catálogo</li>
+                <li style="margin-top: -15px; padding-top: 5px;    height: 25px;" onclick="cargarpaginaHist('/historialCompra/historialCompra.html', 'insertJS')">Historial</li>
+                <li style="margin-top: -15px; padding-top: 5px;     height: 25px;" onclick="cargarpaginaListaProductos('products.html', 'insertJS')">Agregar Compras</li>
+            </ul>
+        </div>
+    </nav>
+    <div id="insertJS" style="height:auto; background:#fdfff7; margin-top:138px;">
+        <div id="contHome">
+            <div class="bienv">
+                <p>Bienvenido Cliente</p>
+            </div>
+            <div class="instruc">
+                <p>Ve a Catálogo para explorar nuestro catálogo de productos.</p>
+                <p>Ve a Notificaciones para conocer las novedades.</p>
+                <p>Ve a Historial para explorar órdenes de compra anteriores.</p>
+                <p>Ve a Agregar Compras para empezar a comprar productos.</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <hr><br><br>
+        <div id="redesSociales">
+            <img id="fb" class="redesSoc" src="img/facebookInv.png" alt="FB">
+            <img id="ig" class="redesSoc" src="img/instagramInv.png" alt="IG">
+            <img id="wa" class="redesSoc" src="img/waInv.png" alt="WA">
+        </div>
+        <div class="cnpInfo">
+            <h4 id="cnp">Consejo Nacional de Productores</h4>
+            <h4 id="cnpLink"><a href="https://www.cnp.go.cr/index.aspx">CNP</a></h4>
+        </div>
+        <div class="askInfo">
+            <h4 id="ask">Creado por Ask-CKJ Coding 2024</h4>
+            <img id="logoask" class="footer" src="img/logoask.png" alt="LogoASK">
+            <p>Copywright@2024 | AskCKJCoding,Inc.</p>
+        </div>
+        <hr><br><br>
+   </footer>
+</body>
+</html>

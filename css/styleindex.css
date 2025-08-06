@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #d1d97a;
+    z-index: 0;
+    font-family: 'Montserrat';
+}
+
+.contBarraSuperior {
+    height: 45px;
+    width: 1700px;
+    margin-left: 110px;
+    margin-right: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #fdfff7;
+    border-radius: 15px;
+    z-index: 1;
+    font-family: 'Montserrat';
+}
+
+.contLogo {
+    margin-top: -30px;
+    background-color: #fdfff7;
+    height: 135px;
+    width: 135px;
+    border-radius: 15px;
+    z-index: 2;
+}
+
+#logoindex {
+    background-color: #fdfff7;
+    position: sticky;
+    width: 100px;
+    height: 100px;
+    margin: 15px;
+    border-radius: 20px;
+    border: 2px black solid;
+    z-index: 3;
+}
+
+#btnRegistro {
+    position: absolute;
+    right: 100px;
+    margin: 10px;
+    background-color: #d1d97a;
+    color: black;
+    font-size: medium;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+#btnLogin {
+    position: absolute;
+    right: 215px;
+    margin: 10px;
+    /*margin-right: 100px;*/
+    margin-left: 515px;
+    background-color: #d1d97a;
+    color: black;
+    font-size: medium;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.contBuscador {
+    display: table-row;
+    border: 10px black solid;
+    height: 40px;
+}
+
+#buscador {
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 10px;
+    width: 400px;
+    height: 25px;
+    border: 2px black solid;
+    border-radius: 5px;
+    text-indent:25px;
+    z-index: 3;
+}
+
+#btnBuscar {
+    position: absolute;
+    left: 1000px;
+    margin-top: 10px;
+    margin-right: 25px;
+    background-color: #d1d97a;
+    color: black;
+    font-size: medium;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+
+section {
+    position: absolute;
+    background-color: #fdfff7;
+    border-radius: 20px;
+    height: 100px;
+    width: 1125px;
+    left: 300px;
+    margin-top: 15px;
+    z-index: 1;
+}
+
+.contTab ul {
+    position: relative;
+    list-style-type: none;
+    margin-left: 250px;
+    z-index: 2;
+}
+
+.contTab li {
+    float: left;
+    text-align: center;
+    padding-left: 15px;
+    padding-right: 15px;
+    height: 100px;
+    width: 460px;
+    background-color: #fdfff7;
+    left: 40px;
+    padding-top: 40px;
+    border-radius: 20px;
+    margin-top: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.internalBody {
+    background-color: #fdfff7;
+    height: 2000px;
+    width: 1625px;
+    margin-left: 110px;
+    margin-top: 125px;
+    border-radius: 20px;
+    padding: 2%;
+    margin-bottom: 20px;
+}

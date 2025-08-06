@@ -1,0 +1,68 @@
+.body {
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  height: 100%;
+  width: 80%;
+  margin: auto;
+}
+
+.user-info {
+  width: 50%;
+  margin: auto;
+  padding: 50px 0;
+}
+
+.checkout {
+  width: 50%;
+  margin: 0 auto;
+  background-color: #f5f5f5;
+  padding: 70px 30px;
+}
+
+.item {
+  display: flex;
+  margin: 0 0 20px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item p {
+  margin: 0;
+}
+
+.item div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item img {
+  width: 180px;
+  height: 100px;
+  margin-right: 20px;
+  object-fit: cover;
+}
+
+.user-info input {
+  width: 90%;
+  display: block;
+  height: 50px;
+  margin: 0 0 20px;
+  padding: 0 15px;
+}
+
+.user-info button {
+  width: 95%;
+  height: 50px;
+  margin-bottom: 12px;
+}
+
+.user-info .pagar {
+  width: 95%;
+  height: 50px;
+  background-color: black;
+  color: #fff;
+}
+
+

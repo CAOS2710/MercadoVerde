@@ -1,0 +1,41 @@
+<html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/landing.js"></script>
+    <title>Landing - Log In</title>
+</head>
+<body>
+    <div class="contenedorBody">
+        <div class="contenedorLogo">
+            <img id="logoHeader" src="img/mercadoverde.jpeg" alt="Logo" onclick="redirijeLanding()">
+            <input type="button" id="btnRegistro" value="Registrarse" onclick="redirijeRegistro()">
+            <!--input type="button" id="btnLogin" value="Log In"-->
+        </div>
+        <section class="loginInfo">
+            <h1 id="inicioSesion">Inicio de Sesión</h1>
+            <form>
+                <label>Usuario:</label><br><br><br>
+                <input id="casillaUser" type="text" name="Usuario" placeholder="Escriba su número de Cédula" maxlength="12" inputmode="numeric" onclick="soloNum1()" required><br><br><br>
+                <label>Contraseña:</label><br><br><br>
+                <input id="casillaPass" type="pwd" name="Contraseña" placeholder="Escriba su Contraseña" required><br><br><br>
+                <input type="submit" id="submit">
+            </form>
+        </section>
+        <div class="passReset">
+            <p onclick="redirijePassReset()">¿Olvidaste tu contraseña?</p>
+        </div>
+        <article>
+            <h5>Si no te has registrado haz click en el siguiente botón para registrarte.</h5>
+            <input type="button" id="btnRegistro2" value="Registrarse" onclick="redirijeRegistro()">
+        </article>
+        <footer class="creadoPor">
+            <h4 id="cnp">Consejo Nacional de Productores</h4>
+            <h4 id="cnpLink"><a href="https://www.cnp.go.cr/index.aspx">CNP</a></h4>
+            <h4 id="ask">Creado por Ask-CKJ Coding 2024</h4>
+            <div class="finallogo">
+                <img id="logoask" class="footer" src="img/logoask.png" alt="LogoASK">
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

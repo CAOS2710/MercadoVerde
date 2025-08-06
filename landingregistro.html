@@ -1,0 +1,61 @@
+<html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/landing.js"></script>
+    <title>Landing - Registro</title>
+</head>
+<body>
+    <div class="contenedorBody">
+        <div class="contenedorLogo">
+            <img id="logoHeader" src="img/mercadoverde.jpeg" alt="Logo" onclick="redirijeLanding()">
+            <input type="button" id="btnRegistro" value="Log In" onclick="redirijeLogin()">
+            <!--input type="button" id="btnLogin" value="Log In"-->
+        </div>
+        <section class="registroInfo">
+            <h1 id="inicioSesion">Registro</h1>
+            <form id="formaRegistro">
+                <label>Nombre:</label><br><br><br>
+                <input id="casillaNom" type="text" placeholder="Rafael" oninput="soloText1()" required><br><br><br>
+                <label>Apellido:</label><br><br><br>
+                <input id="casillaApe" type="text" placeholder="González" oninput="soloText2()" required><br><br><br>
+                <label>Correo Electrónico:</label><br><br><br>
+                <input id="casillaMail" type="email" placeholder="nombre@dominio.com" required><br><br><br>
+                <label>Número de Cédula:</label><br><br><br>
+                <input id="casillaCed" type="text" placeholder="x-xxxx-xxxx" oninput="soloNum2()" required><br><br><br>
+                <label>Teléfono:</label><br><br><br>
+                <input id="casillaTel" type="phone" placeholder="xxxx-xxxx" oninput="soloNum3()" required><br><br><br>
+                <label>Dirección:</label><br><br><br>
+                <input id="casillaDir" type="text" placeholder="100 mts Sur de la Iglesia La Merced" required><br><br><br>
+                <label>Género:</label><br><br><br>
+                <select required>
+                    <option value="escojeOpcion" selected disabled>Escoje una opción</option>
+                    <option value="noOpcion">No Indica</option>
+                    <option value="fem">Femenino</option>
+                    <option value="masc">Masculino</option>
+                </select><br><br><br>
+                <div id="cassillasPass">
+                    <label>Contraseña:</label><br><br><br>
+                    <input id="casillaPass" type="password" placeholder="Coloque su contraseña" minlength="8" pattern="^(?=.*[!@#$%^&*]).{8,}$" required><br><br><br>
+                    <label>Confirmar Contraseña:</label><br><br><br>
+                    <input id="casillaPassConfirm" type="password" placeholder="Coloque de nuevo su contraseña" required minlength="8" pattern="^(?=.*[!@#$%^&*]).{8,}$" oninput="revisaPassCoincide()"><br><br><br>
+                    <label id="passCoincide" style="color: red; display: none;">* Las contraseñas no coinciden</label><br><br><br>
+                    <label id="passRequerimientos">La contraseña debe de tener 8 caracteres y debe utilizar al menos un símbolo.</label><br><br><br>
+                    <input type="submit" id="submit" value="Enviar"><br><br><br>
+                </div>
+            </form>
+        </section>
+        <article>
+            <h5>Si ya estás registrado haz click en el siguiente botón para ingresar.</h5>
+            <input type="button" id="btnLogin2" value="Log In" onclick="redirijeLogin()">
+        </article>
+        <footer class="creadoPor">
+            <h4 id="cnp">Consejo Nacional de Productores</h4>
+            <h4 id="cnpLink"><a href="https://www.cnp.go.cr/index.aspx">CNP</a></h4>
+            <h4 id="ask">Creado por Ask-CKJ Coding 2024</h4>
+            <div class="finallogo">
+                <img id="logoask" class="footer" src="img/logoask.png" alt="LogoASK">
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

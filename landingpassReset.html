@@ -1,0 +1,45 @@
+<html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/landing.js"></script>
+    <title>Landing - Log In</title>
+</head>
+<body>
+    <div class="contenedorBody">
+        <div class="contenedorLogo">
+            <img id="logoHeader" src="img/mercadoverde.jpeg" alt="Logo" onclick="redirijeLanding()">
+            <input type="button" id="btnRegistro" value="Registrarse" onclick="redirijeRegistro()">
+            <input type="button" id="btnLogin" value="Log In" onclick="redirijeLogin()">
+            <!--input type="button" id="btnLogin" value="Log In"-->
+        </div>
+        <section class="loginInfo">
+            <h1 id="inicioSesion">Cambio de Contraseña</h1>
+            <form>
+                <label>Correo Electrónico:</label><br><br><br>
+                <input id="casillaUser" type="email" name="Usuario" placeholder="nombre@dominio.com" inputmode="numeric" required><br><br><br>
+                <input type="submit" id="submit" value="Enviar Correo">
+            </form>
+        </section>
+        <div class="instrucccionesPassReset">
+            <p>A su correo electrónico llegará un email de parte de Mercado Verde.</p>
+            <p>Siga las instrucciones que allí se detallan.</p>
+        </div>
+        <article>
+            <h5>Si no te has registrado haz click en el siguiente botón para registrarte.</h5>
+            <input type="button" id="btnRegistro2" value="Registrarse" onclick="redirijeRegistro()">
+        </article>
+        <article>
+            <h5>Si ya estás registrado haz click en el siguiente botón para ingresar.</h5>
+            <input type="button" id="btnLogin2" value="Log In" onclick="redirijeLogin()">
+        </article>
+        <footer class="creadoPor">
+            <h4 id="cnp">Consejo Nacional de Productores</h4>
+            <h4 id="cnpLink"><a href="https://www.cnp.go.cr/index.aspx">CNP</a></h4>
+            <h4 id="ask">Creado por Ask-CKJ Coding 2024</h4>
+            <div class="finallogo">
+                <img id="logoask" class="footer" src="img/logoask.png" alt="LogoASK">
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

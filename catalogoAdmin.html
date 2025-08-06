@@ -1,0 +1,37 @@
+<div class="conteNav">
+    <nav id="productosNav">
+      <ul id="subProdNav">
+          <li id="subProdNavLiProdGen" onclick="cargarpaginaListaProductos('productsAdmin.html', 'insertJS')">Productos General</li>
+          <li id="subProdNavLiProdCat" onclick="cargarpaginaCatAdmin('catalogoAdmin.html', 'insertJS')">Productos por Categoría</li>
+          <li id="subProdNavLiProdTra" onclick="cargarpaginaCatTramos('tramosAdmin.html', 'insertJS')">Productos por Tramo</li>
+      </ul>
+    </nav>
+  </div>
+<div id="catAdmin">
+    <div id="contenidoEditorCat">
+        <input type="button" id="botonEditCat" value="Editar Categorías" name="EditoCategorias" onclick="botonesAnadirRemover()">
+        <div id="insertRemoveAddButtons"></div>
+    </div>
+    <div id="contCatalogo">
+        <figure onclick="cargarpaginaListaProductos('products.html', 'insertJS')">
+            <img src="/img/frutas.png">
+            <figcaption>Frutas</figcaption>
+        </figure>
+        <figure onclick="cargarpaginaListaProductos('products.html', 'insertJS')">
+            <img src="/img/verduras.png">
+            <figcaption>Verduras</figcaption>
+        </figure>
+        <figure onclick="cargarpaginaListaProductos('products.html', 'insertJS')">
+            <img src="/img/lacteos.png">
+            <figcaption>Lácteos</figcaption>
+        </figure>
+        <figure onclick="cargarpaginaListaProductos('products.html', 'insertJS')">
+            <img src="/img/carnes.png">
+            <figcaption>Carnes</figcaption>
+        </figure>   
+        <figure onclick="cargarpaginaListaProductos('products.html', 'insertJS')">
+            <img src="/img/comida.png">
+            <figcaption>Comidas Preparadas</figcaption>
+        </figure>
+    </div>
+</div>
